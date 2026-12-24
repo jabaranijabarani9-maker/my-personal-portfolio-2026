@@ -18,11 +18,7 @@ I am jabarani, a BCA student interested in technology and cybersecurity. I enjoy
 - Git and GitHub
 - React.js
 - Node.js
-## Projects
-- Real-Time Chat App (Node.js, Express, Socket.io, Helmet): https://github.com/jabaranijabarani9-maker/realtime-chat-app
-- Social Media App (Node.js, Express, CORS, Helmet): https://github.com/jabaranijabarani9-maker/social-media-app
 
-Note: Built & committed via GitHub Mobile; runtime verification pending.
 
 ## Education
 - Bachelor of Computer Applications (BCA)
@@ -31,6 +27,11 @@ Note: Built & committed via GitHub Mobile; runtime verification pending.
 ## Projects
 ### Personal Portfolio Website
 A personal portfolio website created to showcase my education, skills and learning journey.
+## Projects
+- Real-Time Chat App (Node.js, Express, Socket.io, Helmet): https://github.com/jabaranijabarani9-maker/realtime-chat-app
+- Social Media App (Node.js, Express, CORS, Helmet): https://github.com/jabaranijabarani9-maker/social-media-app
+
+Note: Built & committed via GitHub Mobile; runtime verification pending.
 
 ## Contact
 - Email: [Available on request]
