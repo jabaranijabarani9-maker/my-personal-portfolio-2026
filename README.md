@@ -27,7 +27,7 @@ I am jabarani, a BCA student interested in technology and cybersecurity. I enjoy
 ## Projects
 ### Personal Portfolio Website
 A personal portfolio website created to showcase my education, skills and learning journey.
-## Projects
+
 - Real-Time Chat App (Node.js, Express, Socket.io, Helmet): https://github.com/jabaranijabarani9-maker/realtime-chat-app
 - Social Media App (Node.js, Express, CORS, Helmet): https://github.com/jabaranijabarani9-maker/social-media-app
 
