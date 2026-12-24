@@ -4,7 +4,7 @@
 Welcome to my personal portfolio!
 
 ## About Me
-I am a BCA student interested in technology and cybersecurity. I enjoy learning new technical skills and improving my knowledge.
+I am jabarani, a BCA student interested in technology and cybersecurity. I enjoy learning new technical skills and improving my knowledge.
 
 ## Skills
 - HTML (Basic)
@@ -21,6 +21,7 @@ I am a BCA student interested in technology and cybersecurity. I enjoy learning 
 
 ## Education
 - Bachelor of Computer Applications (BCA)
+- patrician college of arts and science
 
 ## Projects
 ### Personal Portfolio Website
